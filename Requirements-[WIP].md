@@ -15,6 +15,6 @@ For eg.: If crude oil prices and the stock price of Airline Company #1 are being
 
 _Ideas that would be good to implement based on time availability:_  
 
-_1. Give suggestions based on real time data - using the example above, instead of just looking for similarities, the suggestion should provide "Airline Company #3" if Airline Company #3 stock was on the rise, or if, there was mention of Airline Company #3 on social media, or an analyst's report._  
+_1. Give suggestions based on real time data - using the example above, instead of just looking for similarities, the suggestion should provide "Airline Company #3" if the stock of Airline Company #3 was on the rise, or if there had been some mention of Airline Company #3 on social media or in an analyst's report in recent past._  
 
 _2. Personalise suggestions based on user history. However, this will depend on the time availability to implement different user identities and the history tracking modules._
