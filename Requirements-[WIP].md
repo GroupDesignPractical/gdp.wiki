@@ -13,7 +13,8 @@ Vague Design: ![](https://github.com/GroupDesignPractical/gdp/blob/master/Design
 This tool will take as input the data being depicted live on the graph, and will make suggestions based on any similarities it finds (much like the suggestions bar on an e-commerce website). 
 For eg.: If crude oil prices and the stock price of Airline Company #1 are being mapped, then the tool will suggest adding to the graph Airline Company #2. The name will be hyperlinked, so clicking on the suggestion will be equivalent to typing in "Airline Company #2" in the search bar.
 
-_Ideas that would be good to implement based on time availability:
-1. Give suggestions based on real time data - using the example above, instead of just looking for similarities, the suggestion should provide "Airline Company #3" if Airline Company #3 stock was on the rise, or if, there was mention of Airline Company #3 on social media, or an analyst's report.
-2. Personalise suggestions based on user history. However, this will depend on the time availability to implement different user identities and the history tracking modules.
-_
+_Ideas that would be good to implement based on time availability:_  
+
+_1. Give suggestions based on real time data - using the example above, instead of just looking for similarities, the suggestion should provide "Airline Company #3" if Airline Company #3 stock was on the rise, or if, there was mention of Airline Company #3 on social media, or an analyst's report._  
+
+_2. Personalise suggestions based on user history. However, this will depend on the time availability to implement different user identities and the history tracking modules._
