@@ -1,6 +1,20 @@
 Here are some requirements...
 
+# User Interface
+
 Vague Design: ![](https://github.com/GroupDesignPractical/gdp/blob/master/Design%20v2.png)
+
+The user can access the system with a web interface. The main part of the web interface is a graph.
+
+The graph has a set of controls that allow the user to select the time scale, with options of 1 month, 6 months, 1 year, and 5 years. It also has controls to allow the user to move from one time frame to another, e.g. from 2007 to 2008.
+
+Three types of data shall be shown on the graph:
+
+1. Market and share prices
+2. Trending media feeds
+3. Links to predictions from market experts
+
+
 
 # System architecture
 
