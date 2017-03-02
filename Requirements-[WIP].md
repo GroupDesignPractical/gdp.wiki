@@ -20,6 +20,8 @@ INSERT HERE about bar types
 
 INSERT HERE about colours and shapes
 
+INSERT HERE about market search and suggestions
+
 # System architecture
 
 Making use of MVC
