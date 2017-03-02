@@ -6,7 +6,7 @@ Vague Design: ![](https://github.com/GroupDesignPractical/gdp/blob/master/Design
 
 The user can access the system with a web interface. The main part of the web interface is a graph.
 
-The graph has a set of controls that allow the user to select the time scale, with options of 1 month, 6 months, 1 year, and 5 years. It also has controls to allow the user to move from one time frame to another, e.g. from 2007 to 2008.
+The graph has a set of controls that allow the user to select the time scale, with options of 1 month, 6 months or 1 year. It also has controls to allow the user to move from one time frame to another, e.g. from 2007 to 2008.
 
 Three types of data shall be shown on the graph:
 
@@ -14,7 +14,11 @@ Three types of data shall be shown on the graph:
 2. Trending media feeds
 3. Links to predictions from market experts
 
+There will be options for the user to select which markets or share prices they want to see on the graph, which media feeds to show trends from, and which sources to show prediction links from.
 
+INSERT HERE about bar types
+
+INSERT HERE about colours and shapes
 
 # System architecture
 
