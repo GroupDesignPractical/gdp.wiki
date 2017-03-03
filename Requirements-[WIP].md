@@ -6,7 +6,7 @@ Vague Design: ![](https://github.com/GroupDesignPractical/gdp/blob/master/Design
 
 The user can access the system with a web interface. The main part of the web interface is a graph.
 
-The graph has a set of controls that allow the user to select the time scale, with options of 1 month, 6 months or 1 year. It also has controls to allow the user to move from one time frame to another, e.g. from 2007 to 2008. The x-axis of the graph will represent a timeline, against which markets, trends and predictions can be plotted. The y-axis of the graph shall represent the market price, and also the popularity of news items, with more higher values appearing closer to the top of the graph.
+The graph has a set of controls that allow the user to select the time scale, with options of 1 month, 6 months or 1 year. It also has controls to allow the user to move from one time frame to another, e.g. from Februrary 2017 to March 2017. The x-axis of the graph will represent a timeline, against which markets, trends and predictions can be plotted. The y-axis of the graph shall represent the market price, and also the popularity of news items, with more higher values appearing closer to the top of the graph.
 
 Three types of data shall be shown on the graph:
 
