@@ -6,7 +6,7 @@ Vague Design: ![](https://github.com/GroupDesignPractical/gdp/blob/master/Design
 
 The user can access the system with a web interface. The main part of the web interface is a graph.
 
-The graph has a set of controls that allow the user to select the time scale, with options of 1 month, 6 months or 1 year. It also has controls to allow the user to move from one time frame to another, e.g. from 2007 to 2008.
+The graph has a set of controls that allow the user to select the time scale, with options of 1 month, 6 months or 1 year. It also has controls to allow the user to move from one time frame to another, e.g. from 2007 to 2008. The x-axis of the graph will represent a timeline, against which markets, trends and predictions can be plotted. The y-axis of the graph shall represent the market price, and also the popularity of news items, with more higher values appearing closer to the top of the graph.
 
 Three types of data shall be shown on the graph:
 
@@ -14,13 +14,13 @@ Three types of data shall be shown on the graph:
 2. Trending media feeds
 3. Links to predictions from market experts
 
-There will be options for the user to select which markets or share prices they want to see on the graph, which media feeds to show trends from, and which sources to show prediction links from.
+There will be options for the user to select which markets or share prices they want to see on the graph, which media feeds to show trends from, and which sources to show prediction links from. There will be a default set of markets, trends and predictions available to select from.
 
-INSERT HERE about bar types
+Market/share prices will be shown with a line of a different colour for each market, trend and news popularity will be shown as a bar chart, with bars at several interviews along the timeframe, and different colour bars for different news sources, and links to predictions will be shown on the graph at the time the prediction was made, with positive predictions appearing in green, and negative ones in red. Neutral predictions will appear blue. Predictions from different sources will have different shapes.
 
-INSERT HERE about colours and shapes
+Also included on the webpage is a search box, where the user can enter a particular market that they want to view and put on the graph. As the user types data into the box, suggestions will appear, and the user can click the market they want. If no suggestions appear, then the market can't be added to the graph.
 
-INSERT HERE about market search and suggestions
+Once a new market is added to the graph, it can be removed by unselecting it, just as with other markets that may appear on the graph by default. The webpage will suggest other markets the user may wish to look at based on their current selection of markets.
 
 # System architecture
 
