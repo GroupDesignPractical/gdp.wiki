@@ -23,16 +23,6 @@ Also included on the webpage is a search box, where the user can enter a particu
 Once a new trend is added to the graph, it can be removed by unselecting it, just as with the other markets that may appear on the graph by default. The webpage will suggest other markets the user may wish to look at based on their current selection of markets.
 
 
-# *Providing live suggestions*
-
-*This tool will take as input the data being depicted live on the graph, and will make suggestions based on any similarities it finds (much like the suggestions bar on an e-commerce website). 
-For eg.: If crude oil prices and the stock price of Airline Company #1 are being mapped, then the tool will suggest adding to the graph Airline Company #2. The name will be hyperlinked, so clicking on the suggestion will be equivalent to typing in "Airline Company #2" in the search bar.*
-
-*Ideas that would be good to implement:*  
-
-_1. Give suggestions based on real time data - using the example above, instead of just looking for similarities, the suggestion should provide "Airline Company #3" if the stock of Airline Company #3 was on the rise, or if there had been some mention of Airline Company #3 on social media or in an analyst's report in recent past._  
-
-_2. Personalise suggestions based on user history. However, this will depend on the time availability to implement different user identities and the history tracking modules._
 
 #Obtaining data from social media and news sources:
 
@@ -43,3 +33,15 @@ This module will use the Twitter Search API(https://dev.twitter.com/rest/public/
 2. The NewsAPI will be used to obtain a metadata for popular articles from different international sources, containing the title, URL address, and a short description of each article.
 
 3. We are still looking for APIs for financial data. Any suggestions would be greatly appreciated.
+
+
+# *Providing live suggestions*
+
+*This tool will take as input the data being depicted live on the graph, and will make suggestions based on any similarities it finds (much like the suggestions bar on an e-commerce website). 
+For eg.: If crude oil prices and the stock price of Airline Company #1 are being mapped, then the tool will suggest adding to the graph Airline Company #2. The name will be hyperlinked, so clicking on the suggestion will be equivalent to typing in "Airline Company #2" in the search bar.*
+
+*Ideas that would be good to implement:*  
+
+_1. Give suggestions based on real time data - using the example above, instead of just looking for similarities, the suggestion should provide "Airline Company #3" if the stock of Airline Company #3 was on the rise, or if there had been some mention of Airline Company #3 on social media or in an analyst's report in recent past._  
+
+_2. Personalise suggestions based on user history. However, this will depend on the time availability to implement different user identities and the history tracking modules._
