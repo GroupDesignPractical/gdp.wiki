@@ -50,7 +50,7 @@ String[]
 </tr>
 <tr>
 <td>
-getMarkets
+getNewsSources
 </td>
 <td>
 Returns a list of news sources that data exists for.
