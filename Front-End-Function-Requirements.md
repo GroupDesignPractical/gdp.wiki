@@ -21,7 +21,12 @@ getMarkets
 Returns a list of markets that data exists for.
 </td>
 <td>
-String[]
+[
+{
+UID: number,
+Name: string
+}
+]
 </td>
 <td>
 [<br>
