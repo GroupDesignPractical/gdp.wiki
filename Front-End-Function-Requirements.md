@@ -1,15 +1,15 @@
 <table>
 <tr>
-<td style="width: 25%;">
+<td style="width: 25%">
 Function
 </td>
-<td style="width: 25%;">
+<td style="width: 25%">
 Purpose
 </td>
-<td style="width: 25%;">
+<td style="width: 25%">
 Returns
 </td>
-<td style="width: 25%;">
+<td style="width: 25%">
 Example Return
 </td>
 </tr>
