@@ -30,9 +30,9 @@ Name: string <br>
 </td>
 <td>
 [<br>
-'FTSE 100', <br>
-'Dow Jones', <br>
-'Crude Oil'<br>
+{1500, 'FTSE 100'}, <br>
+{1400, 'Dow Jones'}, <br>
+{1232, 'Crude Oil'}<br>
 ]
 </td>
 </tr>
