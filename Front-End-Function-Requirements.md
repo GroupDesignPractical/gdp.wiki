@@ -1,8 +1,10 @@
 <table>
 <tr>
+<col width="25%">
 <td style="width: 25%">
 Function
 </td>
+</col>
 <td style="width: 25%">
 Purpose
 </td>
