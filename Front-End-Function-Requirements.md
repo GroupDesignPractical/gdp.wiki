@@ -116,7 +116,7 @@ data: [number]<br>
 }
 </td>
 <td>
-getMarkedData(UID = 1001, startDate = "01/03/2017", endDate = "31/03/2017") = <br>
+getMarketData(UID = 1001, startDate = "01/03/2017", endDate = "31/03/2017") = <br>
 {<br>
 timePeriod: {<br>
 "start": "05/03/2017", <br>
@@ -127,6 +127,68 @@ data: [ <br>
 123.3, 423.3, 232.3, 423.3, 434.4, 532.1, 494.2, 246.5, 533.3, 543.2, 423.4, 429.0, 496.7, 382.1 <br>
 ]<br>
 }
+</td>
+</tr>
+<tr>
+<td>
+getTrendData(UID: number, startDate: date, endDate: date)
+</td>
+<td>
+Returns data from the trend source with requested UID, startDate and endDate. If no data exists, the splits property should be set to 0. Otherwise, any data for the requested date range should be returned.
+</td>
+<td>
+{<br>
+timePeriod: { <br>
+"start": date, <br>
+"end": date, <br>
+"splits": number <br>
+}, <br>
+data: [number]<br>
+}
+</td>
+<td>
+getTrendData(UID = 2002, startDate = "01/03/2017", endDate = "31/03/2017") = <br>
+{<br>
+timePeriod: {<br>
+"start": "01/03/2017", <br>
+"end": "31/03/2017", <br>
+"splits": 0 <br>
+}, <br>
+data: [ <br>
+]<br>
+}
+</td>
+</tr>
+<tr>
+<td>
+getNewsLinks(UID: number, startDate: date, endDate: date)
+</td>
+<td>
+Returns links to articles from the news source with requested UID, between startDate and endDate. If no data exists, the array returned should be empty.
+</td>
+<td>
+[<br>
+{<br>
+"date": date, <br>
+"headline": string, <br>
+"link": string <br>
+}<br>
+]
+</td>
+<td>
+getNewsLinks(UID = 3027, startDate = "01/03/2017", endDate = "31/03/2017") = <br>
+[<br>
+{<br>
+"date": 04/03/2017, <br>
+"headline": '\'Defend NHS with all your might\', Corbyn urges demonstrators', <br>
+"link": 'https://www.theguardian.com/society/2017/mar/04/nhs-funding-cuts-protest-march-london-jeremy-corbyn' <br>
+}, <br>
+{<br>
+"date": 17/03/2017, <br>
+"headline": 'Fleeing from Dante\'s hell on Mount Etna', <br>
+"link": 'https://www.theguardian.com/world/2017/mar/17/fleeing-from-dantes-hell-on-mount-etna' <br>
+}<br>
+]
 </td>
 </tr>
 </table>
