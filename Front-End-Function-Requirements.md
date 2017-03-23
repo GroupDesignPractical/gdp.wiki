@@ -32,7 +32,7 @@ Returns a list of markets that data exists for.
 [<br>
 {<br>
 UID: number, <br>
-Name: string <br>
+name: string <br>
 }<br>
 ]
 </td>
@@ -55,7 +55,7 @@ Returns a list of trend sources that data exists for.
 [<br>
 {<br>
 UID: number, <br>
-Name: string <br>
+name: string <br>
 }<br>
 ]
 </td>
@@ -77,7 +77,7 @@ Returns a list of news sources that data exists for.
 [<br>
 {<br>
 UID: number, <br>
-Name: string <br>
+name: string <br>
 }<br>
 ]
 </td>
