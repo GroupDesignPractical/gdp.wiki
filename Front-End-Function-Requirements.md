@@ -1,9 +1,9 @@
 <table>
 <tr>
-<col width="25%">
-<col width="25%">
-<col width="25%">
-<col width="25%">
+<col width="20%">
+<col width="20%">
+<col width="30%">
+<col width="30%">
 <td style="width: 25%">
 Function
 </td>
@@ -72,6 +72,81 @@ String[]
 'BBC News', <br>
 'Reuters'<br>
 ]
+</td>
+</tr>
+<tr>
+<td>
+getMarketData(UID: number, startDate: date, endDate: date)
+</td>
+<td>
+Returns a list of news sources that data exists for.
+</td>
+<td>
+String[]
+</td>
+<td>
+[<br>
+'BBC News', <br>
+'Reuters'<br>
+]
+</td>
+</tr>
+</table>
+Dates should be strings of format 'dd/mm/yyyy'.
+UIDs for markets should begin with a 1, and should be tabulated here:
+<table>
+<tr>
+<td>
+UID
+</td>
+<td>
+Market Name
+</td>
+</tr>
+<tr>
+<td>
+...
+</td>
+<td>
+...
+</td>
+</tr>
+</table>
+UIDs for trend sources should begin with a 2 and should be tabulated here:
+<table>
+<tr>
+<td>
+UID
+</td>
+<td>
+Trend Source
+</td>
+</tr>
+<tr>
+<td>
+...
+</td>
+<td>
+...
+</td>
+</tr>
+</table>
+UIDs for article sources should begin with a 3, and should be tabulated here:
+<table>
+<tr>
+<td>
+UID
+</td>
+<td>
+News Article Source
+</td>
+</tr>
+<tr>
+<td>
+...
+</td>
+<td>
+...
 </td>
 </tr>
 </table>
