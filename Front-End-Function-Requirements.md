@@ -1,25 +1,21 @@
 <table>
 <tr>
 <col width="25%">
+<col width="25%">
+<col width="25%">
+<col width="25%">
 <td style="width: 25%">
 Function
 </td>
-</col>
-<col width="25%">
 <td style="width: 25%">
 Purpose
 </td>
-</col>
-<col width="25%">
 <td style="width: 25%">
 Returns
 </td>
-</col>
-<col width="25%">
 <td style="width: 25%">
 Example Output
 </td>
-</col>
 </tr>
 <tr>
 <td>
