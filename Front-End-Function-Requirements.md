@@ -5,9 +5,11 @@
 Function
 </td>
 </col>
+<col width="25%">
 <td style="width: 25%">
 Purpose
 </td>
+</col>
 <td style="width: 25%">
 Returns
 </td>
