@@ -10,12 +10,16 @@ Function
 Purpose
 </td>
 </col>
+<col width="25%">
 <td style="width: 25%">
 Returns
 </td>
+</col>
+<col width="25%">
 <td style="width: 25%">
-Example Return
+Example Output
 </td>
+</col>
 </tr>
 <tr>
 <td>
